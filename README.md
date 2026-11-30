@@ -1,5 +1,6 @@
 # Exp-7--Upcounter
 # Design and Verification of a 4-bit Synchronous Up-Counter
+DATE: 20/11/2026
 ## Aim
 To design and verify a 4-bit Synchronous Up-Counter using Verilog HDL, and to observe its behaviour using a testbench and VCD waveform.
 
@@ -88,6 +89,8 @@ count(next) = count + 1   (when en = 1), wrapping from 1111 to 0000
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected state transition table.
 
 ## Output
+<img width="1600" height="900" alt="WhatsApp Image 2026-11-30 at 8 20 22 PM" src="https://github.com/user-attachments/assets/e7e6be1f-2a29-42be-8e2d-8f788b21eea7" />
+
 
 
 
